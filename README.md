@@ -277,7 +277,7 @@ Every push to `main`:
 
 ## Author
 
-**Sudhanshu Kumar** — B.Tech CSE (AI/ML), KIET Group of Institutions
+**Sudhanshu Kumar** — B.Tech CSE (AI), KIET Group of Institutions
 
 - GitHub: [@Sudhanshukumar0007](https://github.com/Sudhanshukumar0007)
 - Blog: [Backprop Diaries](https://backpropdiaries.hashnode.dev)
